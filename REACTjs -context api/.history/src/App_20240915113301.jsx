@@ -1,0 +1,24 @@
+import React, { useState } from "react";
+import Home from "./components/Home";
+import User from "./components/User";
+function App(){
+  return (
+    <div>
+      <nav>
+        <Link to='/'>Home</Link>
+        <Link to='/User'>User</Link>
+        <Link to='/About'>About</Link>
+      </nav>
+
+      <Routes>
+        <Route path='/' element={<Home/>}/>
+        <Route path='/User' element={<User/>}/>
+        <Route path='/About' element={<About/>}/>
+      </Routes>
+
+      <Home/>
+    </div>
+  );
+}
+
+export default App;

@@ -1,0 +1,18 @@
+import React from "react";
+import {Link, Routes} from "react-router-dom";
+function App(){
+  return (
+  <>
+      <nav>
+        <Link to='/'>Home</Link>
+        <Link to='/user'>User</Link>
+        <Link to='/about'>About</Link>
+      </nav>
+
+      <Routes>
+      </Routes>
+  </>
+  );
+}
+
+export default App;
